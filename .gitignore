@@ -1,0 +1,11 @@
+# Ignorar node_modules de AMBOS proyectos
+megadelicias-backend/node_modules/
+mega-delicias-frontend/node_modules/
+
+# Ignorar archivos de entorno
+.env
+megadelicias-backend/.env
+mega-delicias-frontend/.env
+
+# Otros comunes
+.DS_Store
